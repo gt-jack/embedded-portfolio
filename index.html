@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Giritharan R. — Embedded Systems &amp; Hardware Index</title>
+  <meta
+    name="description"
+    content="Engineering index of Giritharan R. featuring embedded systems, ESP32 displays, KiCad power electronics, and hardware builds with YouTube video logs."
+  />
+  <meta name="theme-color" content="#09090b" />
+  <meta property="og:title" content="Giritharan R. — Embedded Systems & Hardware Index" />
+  <meta
+    property="og:description"
+    content="Practical embedded systems, ESP32 firmware, display demos, and KiCad hardware builds—documented on YouTube (@jack_projects) and GitHub."
+  />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Giritharan R. — Embedded Systems & Hardware Index" />
+  <meta
+    name="twitter:description"
+    content="Practical embedded systems, ESP32 firmware, display demos, and KiCad hardware builds with YouTube links."
+  />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2309090b'/%3E%3Crect x='18' y='18' width='28' height='28' rx='4' fill='none' stroke='%23facc15' stroke-width='4'/%3E%3Cpath d='M26 10v8M38 10v8M26 46v8M38 46v8M10 26h8M10 38h8M46 26h8M46 38h8' stroke='%23f4f4f5' stroke-width='3.5' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='32' r='4' fill='%23facc15'/%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Impressive Floating Hardware Modules Background -->
+  <div class="floating-hw-bg" id="floating-hw-bg" aria-hidden="true"></div>
+
+  <!-- Top Bar -->
+  <header class="topbar" id="top">
+    <div class="container topbar-inner">
+      <a href="#top" class="wordmark">
+        <span class="wm-index">GT</span>
+        <span id="nav-brand-name">Giritharan R.</span>
+      </a>
+
+      <nav class="nav" id="nav-links" aria-label="Primary Navigation">
+        <a href="#work">Work</a>
+        <a href="#capabilities">Stack</a>
+        <a href="#profile">Profile</a>
+        <a id="nav-pcb-link" href="https://gt-jack.github.io/pcb-portfolio/" target="_blank" rel="noopener noreferrer">PCB Portfolio &#8599;</a>
+        <a href="#contact">Contact</a>
+        <button type="button" class="link-btn" id="nav-manager-item" hidden>Manage</button>
+      </nav>
+
+      <div class="topbar-right">
+        <a
+          id="nav-youtube-link"
+          href="https://www.youtube.com/@jack_projects"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="yt-btn"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true" width="14" height="14">
+            <path
+              fill="currentColor"
+              d="M23.5 6.2a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.51A3.02 3.02 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3.02 3.02 0 0 0 2.12 2.14c1.88.51 9.38.51 9.38.51s7.5 0 9.38-.51a3.02 3.02 0 0 0 2.12-2.14A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.24 3.6-6.24 3.6Z"
+            />
+          </svg>
+          <span>YouTube</span>
+        </a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="mobile-menu-btn"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+        >
+          Menu
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Editorial Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-meta-strip">
+          <span class="mono" id="hero-eyebrow">EMBEDDED SYSTEMS / FIRMWARE / HARDWARE</span>
+          <span class="mono" id="hero-location">INDIA</span>
+        </div>
+
+        <h1 class="hero-headline">
+          Building practical <em>embedded systems</em> &amp; custom hardware from schematic to bench.
+        </h1>
+
+        <div class="hero-bottom">
+          <p class="hero-lead" id="hero-intro">
+            Microcontroller firmware, display interfaces, KiCad power boards, and bench-tested prototypes—documented step by step on YouTube and GitHub.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#work" class="btn-solid">Browse Index &darr;</a>
+            <a
+              id="hero-youtube-btn"
+              href="https://www.youtube.com/@jack_projects"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-ghost"
+            >
+              Visit @jack_projects &#8599;
+            </a>
+          </div>
+        </div>
+
+        <div class="kpi-strip">
+          <div class="kpi-cell">
+            <span class="kpi-label">INDEXED PROJECTS</span>
+            <strong class="kpi-value" id="stat-project-count">09</strong>
+          </div>
+          <div class="kpi-cell">
+            <span class="kpi-label">DISCIPLINES</span>
+            <strong class="kpi-value" id="stat-category-count">04</strong>
+          </div>
+          <div class="kpi-cell">
+            <span class="kpi-label">VIDEO LOGS</span>
+            <strong class="kpi-value">Every Build</strong>
+          </div>
+          <div class="kpi-cell">
+            <span class="kpi-label">HOSTING</span>
+            <strong class="kpi-value">GitHub Pages</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Archive / Index -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-top">
+          <div>
+            <span class="mono kicker">01 — SELECTED WORK</span>
+            <h2>Project Index</h2>
+          </div>
+          <div class="view-controls">
+            <div class="search-field">
+              <input
+                type="search"
+                id="project-search"
+                placeholder="Filter by MCU, tool, title..."
+                aria-label="Search projects"
+              />
+            </div>
+            <div class="view-switch" role="group" aria-label="Layout view">
+              <button type="button" class="view-btn active" id="view-grid-btn" data-view="grid">Grid</button>
+              <button type="button" class="view-btn" id="view-list-btn" data-view="list">Index</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="tabs-bar" id="filter-pills" role="tablist" aria-label="Project categories"></div>
+
+        <!-- Grid View -->
+        <div class="projects-grid" id="projects-grid"></div>
+
+        <!-- Datasheet / Index List View -->
+        <div class="projects-list" id="projects-list" hidden></div>
+
+        <p class="empty-msg" id="projects-empty" hidden>
+          No projects match your current filter or search query.
+        </p>
+      </div>
+    </section>
+
+    <!-- Capabilities Ledger -->
+    <section class="section section-alt" id="capabilities">
+      <div class="container">
+        <div class="section-top">
+          <div>
+            <span class="mono kicker">02 — CAPABILITIES</span>
+            <h2>Tools &amp; Stack</h2>
+          </div>
+        </div>
+        <div class="ledger" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- Profile / About -->
+    <section class="section" id="profile">
+      <div class="container profile-grid">
+        <div class="profile-photo-col">
+          <div class="photo-frame">
+            <img
+              id="about-avatar"
+              src="assets/profile-giritharan.jpg"
+              alt="Giritharan R."
+            />
+          </div>
+          <span class="mono photo-caption">FIG. 01 — GIRITHARAN R.</span>
+        </div>
+        <div class="profile-text-col">
+          <span class="mono kicker">03 — PROFILE</span>
+          <h2 id="hero-name">Giritharan R.</h2>
+          <p class="profile-role" id="hero-role">Embedded Systems &amp; Hardware Engineer</p>
+          <p class="profile-copy" id="about-text">
+            I design and prototype practical embedded systems—from ESP32 firmware and custom OLED interfaces to KiCad voltage regulator boards and bench-debugged hardware.
+          </p>
+          <div class="profile-links">
+            <a id="profile-yt" href="https://www.youtube.com/@jack_projects" target="_blank" rel="noopener noreferrer" class="underline-link">YouTube Channel &#8599;</a>
+            <a id="profile-pcb" href="https://gt-jack.github.io/pcb-portfolio/" target="_blank" rel="noopener noreferrer" class="underline-link">PCB Portfolio &#8599;</a>
+            <a id="profile-gh" href="https://github.com/gt-jack" target="_blank" rel="noopener noreferrer" class="underline-link">GitHub Profile &#8599;</a>
+            <a id="profile-mail" href="mailto:giridharanramesh3@gmail.com" class="underline-link">Send Email &#8599;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Band -->
+    <section class="section contact-band" id="contact">
+      <div class="container">
+        <span class="mono kicker">04 — GET IN TOUCH</span>
+        <h2 class="contact-headline">Have a hardware build, collaboration, or question?</h2>
+        <div class="contact-rows">
+          <a class="contact-row" id="contact-youtube" href="https://www.youtube.com/@jack_projects" target="_blank" rel="noopener noreferrer">
+            <span class="mono">YOUTUBE</span>
+            <strong id="contact-youtube-text">@jack_projects</strong>
+            <span class="row-arrow">&#8599;</span>
+          </a>
+          <a class="contact-row" id="contact-github" href="https://github.com/gt-jack" target="_blank" rel="noopener noreferrer">
+            <span class="mono">GITHUB</span>
+            <strong id="contact-github-text">github.com/gt-jack</strong>
+            <span class="row-arrow">&#8599;</span>
+          </a>
+          <a class="contact-row" id="contact-pcb" href="https://gt-jack.github.io/pcb-portfolio/" target="_blank" rel="noopener noreferrer">
+            <span class="mono">PCB SITE</span>
+            <strong id="contact-pcb-text">gt-jack.github.io/pcb-portfolio/</strong>
+            <span class="row-arrow">&#8599;</span>
+          </a>
+          <a class="contact-row" id="contact-email" href="mailto:giridharanramesh3@gmail.com">
+            <span class="mono">EMAIL</span>
+            <strong id="contact-email-text">giridharanramesh3@gmail.com</strong>
+            <span class="row-arrow">&#8599;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="mono">&copy; <span id="footer-year">2026</span> <span id="footer-name">Giritharan R.</span></span>
+      <button type="button" class="footer-admin-btn" id="unlock-manager-btn">Manage Projects</button>
+    </div>
+  </footer>
+
+  <!-- Right Slide-Over Project Drawer -->
+  <div class="drawer-backdrop" id="detail-modal" role="dialog" aria-modal="true" aria-labelledby="detail-title" hidden>
+    <aside class="drawer">
+      <div class="drawer-head">
+        <span class="mono" id="detail-index-label">PROJECT 01</span>
+        <button type="button" class="icon-close" id="detail-close-btn" aria-label="Close drawer">&times;</button>
+      </div>
+
+      <div class="drawer-body">
+        <div class="drawer-badges">
+          <span class="tag-pill tag-accent" id="detail-category"></span>
+        </div>
+        <h3 id="detail-title"></h3>
+
+        <div class="drawer-stage" id="detail-stage"></div>
+        <div class="drawer-stage-bar">
+          <button type="button" class="mini-btn" id="media-prev-btn">&larr; Prev</button>
+          <span class="mono" id="media-counter">1 / 1</span>
+          <button type="button" class="mini-btn" id="media-next-btn">Next &rarr;</button>
+        </div>
+        <p class="media-caption" id="media-caption"></p>
+        <div class="drawer-thumbs" id="detail-thumbs"></div>
+
+        <dl class="spec-ledger">
+          <div>
+            <dt class="mono">PLATFORM</dt>
+            <dd id="detail-platform">—</dd>
+          </div>
+          <div>
+            <dt class="mono">TOOLS</dt>
+            <dd id="detail-tools">—</dd>
+          </div>
+        </dl>
+
+        <p class="drawer-desc" id="detail-description"></p>
+
+        <div class="drawer-highlights" id="detail-highlights-wrap">
+          <h4 class="mono">BUILD NOTES</h4>
+          <ul id="detail-highlights"></ul>
+        </div>
+
+        <div class="drawer-tags" id="detail-tags"></div>
+
+        <div class="drawer-actions">
+          <a
+            id="detail-linkedin-link"
+            href="https://www.linkedin.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-solid btn-li-solid"
+            hidden
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true" width="14" height="14">
+              <path
+                fill="currentColor"
+                d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"
+              />
+            </svg>
+            <span id="detail-linkedin-label">View on LinkedIn</span>
+          </a>
+          <a
+            id="detail-github-link"
+            href="https://github.com/gt-jack"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-ghost"
+          >
+            Source on GitHub &#8599;
+          </a>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Password Modal -->
+  <div class="modal-backdrop" id="auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-title" hidden>
+    <div class="dialog-box dialog-sm">
+      <div class="dialog-head">
+        <h3 id="auth-title">Project Manager</h3>
+        <button type="button" class="icon-close" id="auth-close-btn" aria-label="Close">&times;</button>
+      </div>
+      <p class="dialog-sub">Enter your local admin password to edit projects or export <code>data/projects.js</code>.</p>
+      <form id="auth-form">
+        <label class="field">
+          <span class="mono">PASSWORD</span>
+          <input type="password" id="auth-password-input" autocomplete="off" required />
+        </label>
+        <p class="error-text" id="auth-error" hidden>Incorrect password. Check data/projects.js or README.md.</p>
+        <button type="submit" class="btn-solid">Unlock</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Project Manager Modal -->
+  <div class="modal-backdrop" id="manager-modal" role="dialog" aria-modal="true" aria-labelledby="manager-title" hidden>
+    <div class="dialog-box dialog-lg">
+      <div class="dialog-head">
+        <div>
+          <h3 id="manager-title">Project Manager</h3>
+          <p class="dialog-sub">Preview updates locally, then click <strong>Export data/projects.js</strong> to publish on GitHub Pages.</p>
+        </div>
+        <div class="dialog-head-actions">
+          <button type="button" class="btn-solid btn-sm" id="export-data-btn">Export data/projects.js</button>
+          <button type="button" class="btn-ghost btn-sm" id="reset-data-btn">Reset Defaults</button>
+          <button type="button" class="icon-close" id="manager-close-btn" aria-label="Close">&times;</button>
+        </div>
+      </div>
+
+      <div class="manager-grid">
+        <div class="manager-sidebar">
+          <div class="sidebar-top">
+            <span class="mono">ENTRIES</span>
+            <button type="button" class="mini-btn" id="new-project-btn">+ New</button>
+          </div>
+          <div class="manager-list" id="manager-list"></div>
+        </div>
+
+        <form class="manager-form" id="project-form">
+          <input type="hidden" id="form-id" />
+          <div class="form-row-2">
+            <label class="field">
+              <span class="mono">TITLE *</span>
+              <input type="text" id="form-title" required placeholder="e.g. ESP32 Sensor Node" />
+            </label>
+            <label class="field">
+              <span class="mono">CATEGORY</span>
+              <select id="form-category"></select>
+            </label>
+          </div>
+
+          <div class="form-row-2">
+            <label class="field">
+              <span class="mono">PLATFORM</span>
+              <input type="text" id="form-platform" placeholder="ESP32 / KiCad" />
+            </label>
+            <label class="field">
+              <span class="mono">TOOLS</span>
+              <input type="text" id="form-tools" placeholder="Arduino C++ • I2C" />
+            </label>
+          </div>
+
+          <label class="field">
+            <span class="mono">TAGS (COMMA SEPARATED)</span>
+            <input type="text" id="form-tags" placeholder="ESP32, OLED, I2C" />
+          </label>
+
+          <div class="form-row-2">
+            <label class="field">
+              <span class="mono">YOUTUBE LINK *</span>
+              <input type="url" id="form-youtube-url" placeholder="https://www.youtube.com/@jack_projects" />
+            </label>
+            <label class="field">
+              <span class="mono">YOUTUBE LABEL</span>
+              <input type="text" id="form-youtube-label" placeholder="Watch on YouTube" />
+            </label>
+          </div>
+
+          <div class="form-row-2">
+            <label class="field">
+              <span class="mono">LINKEDIN LINK (OPTIONAL)</span>
+              <input type="url" id="form-linkedin-url" placeholder="https://www.linkedin.com/posts/..." />
+            </label>
+            <label class="field">
+              <span class="mono">GITHUB LINK (OPTIONAL)</span>
+              <input type="url" id="form-github-url" placeholder="https://github.com/gt-jack/..." />
+            </label>
+          </div>
+
+          <label class="field">
+            <span class="mono">DESCRIPTION</span>
+            <textarea id="form-description" rows="3"></textarea>
+          </label>
+
+          <label class="field">
+            <span class="mono">BUILD NOTES (ONE PER LINE)</span>
+            <textarea id="form-highlights" rows="3"></textarea>
+          </label>
+
+          <label class="field">
+            <span class="mono">MEDIA PATHS (ONE PER LINE)</span>
+            <textarea id="form-media-paths" rows="2" placeholder="assets/my-project/demo.gif"></textarea>
+          </label>
+
+          <label class="field">
+            <span class="mono">ADD LOCAL PREVIEW MEDIA</span>
+            <input type="file" id="form-media-files" accept="image/*,video/mp4,video/webm" multiple />
+            <small class="hint">Copy files into <code>assets/</code> before pushing to GitHub Pages.</small>
+          </label>
+
+          <div class="form-footer">
+            <button type="submit" class="btn-solid">Save Project</button>
+            <button type="button" class="btn-danger" id="delete-project-btn" hidden>Delete</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="data/projects.js"></script>
+  <script src="js/floating-modules.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
